@@ -1,0 +1,83 @@
+<svg viewBox="0 0 300 640" xmlns="http://www.w3.org/2000/svg" style="height:100%;width:auto;overflow:visible">
+  <!-- Nhân vật "ha" (bản 3): nét chibi màu phẳng.
+       Bộ phận (class) giữ nguyên tên: nv-toan, nv-chan, nv-tayT > nv-khuyuT, nv-than, nv-tayP > nv-khuyuP, nv-dau, nv-mat, nv-mieng.
+       Khớp xoay (vai, khuỷu, cổ, tâm mắt) ghi trong khop.json. -->
+  <g class="nv-toan" stroke="#1f1b18" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- chân: quần đen ống rộng, giày xám -->
+    <g class="nv-chan">
+      <path d="M104 398 L102 584 Q124 589 147 584 L150 418 Z" fill="#2f3036"/>
+      <path d="M150 418 L153 584 Q176 589 198 584 L196 398 Z" fill="#2f3036"/>
+      <path d="M104 396 L196 396 L196 418 L104 418 Z" fill="#2f3036"/>
+      <path d="M96 596 Q96 580 116 580 L140 580 Q151 580 151 593 L151 604 Q151 610 145 610 L101 610 Q96 610 96 604 Z" fill="#c9ccd1"/>
+      <path d="M149 593 Q149 580 160 580 L184 580 Q204 580 204 596 L204 604 Q204 610 199 610 L155 610 Q149 610 149 604 Z" fill="#c9ccd1"/>
+      <path d="M98 603 L149 603 M151 603 L202 603" fill="none" stroke="#fff" stroke-width="2.5"/>
+    </g>
+
+    <!-- tay trái (bên trái người xem): cánh tay to, khuỷu gập, bàn tay xòe, vòng tay đen; tay áo rộng tới gần khuỷu -->
+    <g class="nv-tayT">
+      <rect x="83" y="266" width="26" height="72" rx="13" fill="#ecc6a3"/>
+      <g class="nv-khuyuT">
+        <rect x="84" y="322" width="24" height="70" rx="12" fill="#ecc6a3"/>
+        <rect x="83" y="372" width="26" height="9" rx="3" fill="#26262b" stroke-width="2"/>
+        <path d="M84 388 C79 401 79 414 85 422 C91 429 102 428 107 421 C112 413 111 401 108 388 Z" fill="#ecc6a3"/>
+        <path d="M85 394 C76 396 73 405 78 408" fill="#ecc6a3"/>
+      </g>
+      <path d="M104 244 Q78 250 72 276 L74 328 Q96 338 120 328 L120 262 Z" fill="#1d1d21"/>
+    </g>
+
+    <!-- thân: người đậm, vai rộng, áo thun đen rộng (oversize) dáng hộp, chữ "HA" + "AI Thực Chiến" -->
+    <g class="nv-than">
+      <path d="M150 240 L110 246 Q86 252 84 276 L88 410 Q150 420 212 410 L216 276 Q214 252 190 246 Z" fill="#1d1d21"/>
+      <path d="M130 242 Q150 262 170 242" fill="#ecc6a3"/>
+      <path d="M127 241 Q150 267 173 241" fill="none" stroke="#3a3a42" stroke-width="3"/>
+      <g fill="#f4f4f4" stroke="none" font-family="'Barlow Semi Condensed', 'Segoe UI', sans-serif" font-weight="700" text-anchor="middle">
+        <text x="150" y="314" font-size="44">HA</text>
+        <text x="150" y="338" font-size="17">AI Thực Chiến</text>
+      </g>
+    </g>
+
+    <!-- tay phải (bên phải người xem) -->
+    <g class="nv-tayP">
+      <rect x="191" y="266" width="26" height="72" rx="13" fill="#ecc6a3"/>
+      <g class="nv-khuyuP">
+        <rect x="192" y="322" width="24" height="70" rx="12" fill="#ecc6a3"/>
+        <path d="M216 388 C221 401 221 414 215 422 C209 429 198 428 193 421 C188 413 189 401 192 388 Z" fill="#ecc6a3"/>
+        <path d="M215 394 C224 396 227 405 222 408" fill="#ecc6a3"/>
+      </g>
+      <path d="M196 244 Q222 250 228 276 L226 328 Q204 338 180 328 L180 262 Z" fill="#1d1d21"/>
+    </g>
+
+    <!-- đầu -->
+    <g class="nv-dau">
+      <path d="M130 212 L130 244 Q150 252 170 244 L170 212 Z" fill="#e2b894"/>
+      <!-- tai -->
+      <ellipse cx="70" cy="162" rx="11" ry="16" fill="#ecc6a3"/>
+      <ellipse cx="230" cy="162" rx="11" ry="16" fill="#ecc6a3"/>
+      <path d="M67 156 Q73 162 69 170 M233 156 Q227 162 231 170" fill="none" stroke-width="2.5"/>
+      <!-- mặt tròn đầy, má bầu, cằm rộng -->
+      <path d="M71 150 C71 104 106 84 150 84 C194 84 229 104 229 150 C229 200 206 234 150 236 C94 234 71 200 71 150 Z" fill="#ecc6a3"/>
+      <!-- tóc: khối dày phủ rộng cả đầu, đỉnh phồng; mái dày rủ ngang trán, lệch nhẹ sang trái người xem; hai bên che phía trên tai -->
+      <path d="M68 154 C58 96 94 40 152 38 C210 36 244 94 232 152
+               Q228 128 216 112 Q206 116 198 106 Q186 116 170 108 Q160 122 146 118
+               Q136 132 122 128 Q112 140 100 134 Q90 142 82 150 Q74 152 68 154 Z" fill="#1c1c22"/>
+      <path d="M128 44 C136 30 160 26 176 34 C166 34 158 38 152 44" fill="#1c1c22"/>
+      <path d="M112 60 Q150 44 196 58 M96 92 Q120 70 150 66" fill="none" stroke="#50505c" stroke-width="2.5"/>
+      <!-- lông mày dày, thẳng -->
+      <path d="M100 140 Q114 135 129 138 M171 138 Q186 135 200 140" fill="none" stroke-width="5.5"/>
+      <!-- mắt hơi híp khi cười -->
+      <g class="nv-mat" stroke="none" fill="#1f1b18">
+        <ellipse cx="117" cy="162" rx="7.5" ry="5"/>
+        <ellipse cx="183" cy="162" rx="7.5" ry="5"/>
+        <circle cx="119" cy="160" r="1.8" fill="#fff"/>
+        <circle cx="185" cy="160" r="1.8" fill="#fff"/>
+      </g>
+      <path d="M107 155 Q117 151 128 155 M172 155 Q183 151 193 155" fill="none" stroke-width="2.5"/>
+      <!-- mũi, má -->
+      <path d="M145 184 Q150 188 156 184" fill="none" stroke-width="2.5"/>
+      <ellipse cx="98" cy="190" rx="12" ry="6" fill="#e9a58c" stroke="none" opacity=".28"/>
+      <ellipse cx="202" cy="190" rx="12" ry="6" fill="#e9a58c" stroke="none" opacity=".28"/>
+      <!-- cười mỉm lệch -->
+      <path class="nv-mieng" d="M134 204 Q150 212 167 200" fill="none" stroke-width="3.2"/>
+    </g>
+  </g>
+</svg>

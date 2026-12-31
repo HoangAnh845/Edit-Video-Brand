@@ -1,0 +1,16 @@
+{
+ "ten": "ha",
+ "khung_ve": [300, 640],
+ "khop": {"dau": [150, 240], "tayT": [96, 262], "tayP": [204, 262], "khuyuT": [96, 330], "khuyuP": [204, 330]},
+ "mat": [150, 162],
+ "tu_the": {
+  "dung":       {"tayT": 6,   "khuyuT": 4,   "tayP": -6,   "khuyuP": -4,  "dau": 0},
+  "chi":        {"tayT": 6,   "khuyuT": 4,   "tayP": -100, "khuyuP": -15, "dau": 6},
+  "chi_trai":   {"tayT": 100, "khuyuT": 15,  "tayP": -6,   "khuyuP": -4,  "dau": -6},
+  "gio_tay":    {"tayT": 6,   "khuyuT": 4,   "tayP": -150, "khuyuP": 20,  "dau": 4},
+  "dang_tay":   {"tayT": 55,  "khuyuT": 22,  "tayP": -55,  "khuyuP": -22, "dau": 0},
+  "chong_nanh": {"tayT": 42,  "khuyuT": -72, "tayP": -42,  "khuyuP": 72 , "dau": -4},
+  "nhun_vai":   {"tayT": 22,  "khuyuT": 78,  "tayP": -22,  "khuyuP": -78, "dau": -5},
+  "vay_tay":    {"tayT": 6,   "khuyuT": 4,   "tayP": -70,  "khuyuP": -80, "dau": 4}
+ }
+}

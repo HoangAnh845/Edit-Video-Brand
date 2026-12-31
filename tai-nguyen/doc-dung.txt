@@ -1,0 +1,37 @@
+# doc-dung.txt – sửa cách giọng AI đọc (dùng chung mọi video, đọc bởi _skill\hoat-hinh\scripts\tao_giong.py)
+# Mỗi dòng: chữ trên màn hình = cách đọc. Chỉ đổi lời đưa cho máy đọc; phụ đề vẫn giữ chữ gốc.
+# Khớp nguyên chữ (không khớp giữa chữ), cụm dài được thay trước. Dòng bắt đầu bằng # là ghi chú.
+# Nghe thấy chữ nào đọc sai thì thêm một dòng, rồi chạy lại tao_giong.py (chỉ câu có chữ đó được đọc lại).
+#
+# Ví dụ (bỏ dấu # để bật):
+# ChatGPT = chát gi pi ti
+# Claude = cờ-lốt
+# GPT = gi pi ti
+# KPI = cây pi ai
+# 1–2 năm = một đến hai năm
+# % = phần trăm
+
+# --- đã bật (video 003, nghe lại bằng whisper 16/12/2026) ---
+ChatGPT = chát gi pi ti
+Claude = cờ-lốt
+Gemini = giê-mi-nai
+MoneyPrinterTurbo = mơ-ni prin-tơ tơ-bô
+VoxCPM = vốc xi pi em
+TradingAgents = tre-đinh ây-giần
+skill = xờ-kiu
+Skills = xờ-kiu
+zip = díp
+grill-me = gờ-ril mi
+Superpowers = xu-pơ pao-ơ
+handoff = hen-đóp
+frontend-design = phờ-rôn-en đi-dai
+Anthropic = en-thờ-rô-pích
+SKILL.md = xờ-kiu chấm em đê
+code = cốt
+CapCut = cáp cắt
+HTML = ét-tê-em-eo
+GSAP = gi-ét-sáp
+FFmpeg = ép-ép-em-pét
+Chrome = crôm
+font = phông
+clip = cờ-líp

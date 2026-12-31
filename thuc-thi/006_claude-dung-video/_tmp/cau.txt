@@ -1,0 +1,11 @@
+1|Video bạn đang xem không dựng bằng CapCut. Nó do Claude viết code mà ra.
+2|Claude không cắt ghép video. Nó vẽ từng khung hình bằng code, giống làm một trang web, rồi ghép lại thành phim.
+2|Kênh dùng HTML và GSAP để vẽ, Chrome chụp từng khung, FFmpeg ghép video. Tất cả đều miễn phí.
+3|Quy trình bốn bước. Một: viết lời, rồi làm giọng đọc trước.
+3|Hai: lấy mốc thời gian từng chữ, để chữ trên hình nảy đúng lúc giọng đọc tới.
+3|Ba: bảo Claude làm bảng cảnh cho bạn duyệt trước. Sửa ở bảng nhanh hơn sửa video gấp nhiều lần.
+3|Bốn: cho Claude dựng, tự soát chữ tràn, rồi bạn góp ý thật cụ thể, kiểu "chữ to gấp rưỡi".
+4|Video năm mươi bảy giây, máy dựng chỉ khoảng một phút.
+5|Nhưng nhớ: Claude giỏi chữ và bố cục, chứ không chọn hộ khoảnh khắc đắt trong clip quay. Nhạc và font phải có quyền dùng.
+6|Bạn muốn kênh chia sẻ bước nào kỹ hơn? Bình luận nhé.
+6|Theo dõi HA - AI Thực Chiến để dùng AI vào việc thật nhé!

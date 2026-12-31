@@ -1,0 +1,18 @@
+node_modules/
+__pycache__/
+xuat/
+# video và tư liệu của người khác, ảnh thật: không đưa lên kho công khai
+Ideas/*
+style-edit/*
+!Ideas/.gitkeep
+!style-edit/.gitkeep
+nhan-vat/*/goc/
+nhan-vat/*/so-sanh.png
+# file tạo lại được
+tai-nguyen/nhac/*.wav
+thuc-thi/**/_tmp/*
+!thuc-thi/006_claude-dung-video/_tmp/cau.txt
+thuc-thi/**/*.mp4
+thuc-thi/**/*.mp3
+thuc-thi/**/ke-hoach-hh.json
+thuc-thi/**/bia-*.png
